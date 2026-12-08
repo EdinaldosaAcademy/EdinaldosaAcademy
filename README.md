@@ -1,7 +1,5 @@
 # Hi, I'm Edinaldo Sá 👋
 
-<img src="Edinaldo.png" alt="Edinaldo Sá" width="200">
-
 ### Senior Software Engineer & Solution Architect · Physics Researcher
 
 **Warsaw, Poland · On-site & Remote**
