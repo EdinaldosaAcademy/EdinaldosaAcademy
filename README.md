@@ -1,5 +1,7 @@
 # Hi, I'm Edinaldo Sá 👋
 
+<img src="Edinaldo.png" alt="Edinaldo Sá" width="200">
+
 ### Senior Software Engineer & Solution Architect · Physics Researcher
 
 **Warsaw, Poland · On-site & Remote**
@@ -45,6 +47,30 @@ I came to Warsaw for a physics project linked to my Physics master's at FURG: **
 - **Enneal LIMS:** my lab-management product for universities — from sample to publication (FAIR / DOI), built by someone who actually works in a lab
 
 > **Physics in one line:** I build things I can measure, and I measure things I can build.
+
+---
+
+## ➗ Mathematics — The Language Behind Physics and Software
+
+Physics and software are both applied mathematics — one measures the world, the other models it.
+
+### 🎓 Computational Modeling
+**M.Sc. in Computer Science: Computational Modeling** — Universidade Federal do Rio Grande (FURG) · Aug 2023 — Dec 2025
+
+### 🧮 What I do with mathematics
+- **Modeling & simulation:** computational modeling of systems, from a physics device in the lab to a decision-support system in insurance — the same habit of turning a real problem into a model, testing it, and measuring the result
+- **Algorithms & data structures:** postgraduate training in Algorithms & Data Structures (Faculdade Focus, 2021–2022), applied every day in performance tuning, complex SQL, and system design
+- **Data & decisions:** a rule-based decision-support system aligned with ISO/IEC standards, with **+25% decision accuracy** — modeling, rules, and measurement, not guesswork
+- **Physics mathematics:** the math behind solid-state physics and 2D materials — characterization, measurement analysis, and data processing with Python
+- **Learning systems:** reinforcement learning in a NetLogo lab, where game enemies learn before reaching the game in C# — in *Ecos de Aether*
+- **Optimization:** performance optimization, resilience, and high-availability systems — measuring, modeling, and improving, step by step
+
+### 🧠 Mathematics × Physics × Software
+- **Physics** gives me the questions and the measurements
+- **Mathematics** gives me the models to explain them
+- **Software** gives me the tools to build, test, and scale them
+
+> **Mathematics in one line:** if I can model it, I can measure it — and if I can measure it, I can improve it.
 
 ---
 
